@@ -1,4 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I’m Jean Desulme
+
+## 🚀 Solutions Engineer | Cloud & Automation Enthusiast
+
+- 💼 Experienced Engineer specializing in cloud, automation, and DevOps
+
+---
+
+### 🛠️ Top Skills
+- **Python** | **AWS** | **GitHub Actions**
+- Cloud Architecture, Automation, CI/CD, Infrastructure as Code
+
+### 💡 About Me
+Passionate about building scalable solutions that empower teams to move faster and smarter. Dedicated to lifelong learning and sharing knowledge with the tech community.
 
 <!--
 **jdesulme/jdesulme** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
